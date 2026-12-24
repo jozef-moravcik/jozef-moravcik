@@ -4,6 +4,9 @@ To make it easier for you to find these projects, here are the links to the indi
 
 ### 🏠 Home Assistant HACS Integrations
 
+#### ⚡ [HVAC AUX](https://github.com/jozef-moravcik-homeassistant/hvac-aux)
+
+#### ⚡ [Modbus Tools](https://github.com/jozef-moravcik-homeassistant/modbus-tools)
 
 #### ⚡ [Power Meters JSY family](https://github.com/jozef-moravcik-homeassistant/power-meter-jsy)
 
